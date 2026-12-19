@@ -1,0 +1,38 @@
+{
+  "name": "viralsystem",
+  "displayName": "ViralSystem",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Research the Meta ads, landing pages and funnels of businesses that sell online, and follow advertisers.",
+  "author": {
+    "name": "ViralSystem",
+    "email": "support@viralsystem.ai"
+  },
+  "publisher": "ViralSystem",
+  "homepage": "https://viralsystem.ai/docs/mcp",
+  "repository": "https://github.com/agentyahya2/viralsystem-cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "viralsystem",
+    "meta-ads",
+    "facebook-ads",
+    "ad-library",
+    "competitor-research",
+    "ad-creatives",
+    "funnels",
+    "landing-pages",
+    "marketing",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "viralsystem",
+    "marketing",
+    "advertising",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
